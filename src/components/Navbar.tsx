@@ -33,7 +33,7 @@ export default function Navbar() {
           <Link href="/kryefaqja" className="group flex items-center">
             {/* Mobile logo */}
             <Image
-              src="/images/logo.png"
+              src="/LuljaLuxury/images/logo.png"
               alt="Lulja Luxury Logo"
               width={200}
               height={140}
@@ -43,7 +43,7 @@ export default function Navbar() {
             />
             {/* Desktop logo */}
             <Image
-              src="/images/logo.png"
+              src="/LuljaLuxury/images/logo.png"
               alt="Lulja Luxury Logo"
               width={260}
               height={180}

@@ -134,7 +134,7 @@ export default function SallenPage() {
               <span className="absolute bottom-4 right-4 w-8 h-8 border-b border-r border-gold/40 z-10" />
 
               <Image
-                src="/images/1.jpg"
+                src="/LuljaLuxury/images/1.jpg"
                 alt="Salla Lulja Luxury – Pamja Kryesore"
                 fill
                 className="object-cover"
@@ -210,7 +210,7 @@ export default function SallenPage() {
               }}
             >
               <Image
-                src="/images/4.jpg"
+                src="/LuljaLuxury/images/4.jpg"
                 alt="Salla Lulja Luxury – Detajet"
                 fill
                 className="object-cover"
@@ -254,7 +254,7 @@ export default function SallenPage() {
                 controls
                 className="w-full h-full object-cover"
               >
-                <source src="../videos/1.mp4" type="video/mp4" />
+                <source src="/LuljaLuxury/videos/1.mp4" type="video/mp4" />
               </video>
             </div>
           </div>

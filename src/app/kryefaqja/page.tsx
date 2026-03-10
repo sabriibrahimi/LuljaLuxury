@@ -227,7 +227,7 @@ export default function KryefaqjaPage() {
 
               <div className="gallery-item" style={{ height: "380px" }}>
                 <Image
-                  src="/images/1.jpg"
+                  src="/LuljaLuxury/images/1.jpg"
                   alt="Salla Lulja Luxury"
                   fill
                   className="object-cover"
@@ -513,7 +513,7 @@ export default function KryefaqjaPage() {
                 }}
               >
                 <Image
-                  src="/images/4.jpg"
+                  src="/LuljaLuxury/images/4.jpg"
                   alt="Moment 4"
                   fill
                   className="object-cover"
@@ -534,7 +534,7 @@ export default function KryefaqjaPage() {
                   playsInline
                   className="w-full h-full object-cover"
                 >
-                  <source src="../videos/2.mp4" type="video/mp4" />
+                  <source src="/LuljaLuxury/videos/2.mp4" type="video/mp4" />
                 </video>
               </div>
             </div>
@@ -555,7 +555,7 @@ export default function KryefaqjaPage() {
                 playsInline
                 className="w-full h-full object-cover"
               >
-                <source src="../videos/3.mp4" type="video/mp4" />
+                <source src="/LuljaLuxury/videos/3.mp4" type="video/mp4" />
               </video>
             </div>
           </div>

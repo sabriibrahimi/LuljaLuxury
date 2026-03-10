@@ -21,7 +21,7 @@ export default function LandingPage() {
         playsInline
         className="absolute inset-0 w-full h-full object-cover"
       >
-        <source src="./videos/1.mp4" type="video/mp4" />
+        <source src="/LuljaLuxury/videos/1.mp4" type="video/mp4" />
       </video>
 
       {/* Elegant Multi-layer Overlay */}
