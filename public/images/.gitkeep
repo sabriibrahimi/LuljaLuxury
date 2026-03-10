@@ -1,0 +1,2 @@
+// This file is needed to ensure videos are served correctly from Next.js
+// Images and videos are stored in /public/images/ and /public/videos/
