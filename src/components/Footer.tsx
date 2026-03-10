@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { FaInstagram, FaFacebookF, FaTiktok } from "react-icons/fa";
 
 const socialLinks = [

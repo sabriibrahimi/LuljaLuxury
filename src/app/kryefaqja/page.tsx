@@ -6,7 +6,6 @@ import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { FaInstagram, FaFacebookF, FaTiktok, FaPhone, FaMapMarkerAlt } from "react-icons/fa";
-import { MdEmail } from "react-icons/md";
 
 // Hook for scroll-triggered animations
 function useInView(threshold = 0.1) {
@@ -380,7 +379,7 @@ export default function KryefaqjaPage() {
                   lineHeight: 0.8,
                 }}
               >
-                "
+                &ldquo;
               </div>
 
               <p
@@ -604,7 +603,7 @@ export default function KryefaqjaPage() {
                 letterSpacing: "0.04em",
               }}
             >
-              Jemi këtu për t'ju ndihmuar të planifikoni momentin tuaj të ëndrës.
+              Jemi këtu për t&apos;ju ndihmuar të planifikoni momentin tuaj të ëndrës.
             </p>
           </div>
 
