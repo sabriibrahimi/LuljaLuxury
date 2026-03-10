@@ -14,10 +14,10 @@ export default function SallenPage() {
   }, []);
 
   const hallImages = [
-    { src: "/images/1.jpg", alt: "Salla Lulja Luxury" },
-    { src: "/images/2.jpg", alt: "Salla – Pamje 2" },
-    { src: "/images/3.jpg", alt: "Salla – Pamje 3" },
-    { src: "/images/4.jpg", alt: "Salla – Dekorimi" },
+    { src: "/LuljaLuxury/images/1.jpg", alt: "Salla Lulja Luxury" },
+    { src: "/LuljaLuxury/images/2.jpg", alt: "Salla – Pamje 2" },
+    { src: "/LuljaLuxury/images/3.jpg", alt: "Salla – Pamje 3" },
+    { src: "/LuljaLuxury/images/4.jpg", alt: "Salla – Dekorimi" },
   ];
 
   return (

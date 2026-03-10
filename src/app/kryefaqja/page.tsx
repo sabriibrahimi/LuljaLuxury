@@ -475,7 +475,7 @@ export default function KryefaqjaPage() {
           <div className="max-w-6xl mx-auto">
             {/* Top row: 2 images */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
-              {["/images/2.jpg", "/images/3.jpg"].map((src, i) => (
+              {["/LuljaLuxury/images/2.jpg", "/LuljaLuxury/images/3.jpg"].map((src, i) => (
                 <div
                   key={src}
                   className="gallery-item relative overflow-hidden"
