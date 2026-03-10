@@ -254,7 +254,7 @@ export default function SallenPage() {
                 controls
                 className="w-full h-full object-cover"
               >
-                <source src="/videos/1.mp4" type="video/mp4" />
+                <source src="../videos/1.mp4" type="video/mp4" />
               </video>
             </div>
           </div>

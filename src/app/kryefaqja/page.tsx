@@ -534,7 +534,7 @@ export default function KryefaqjaPage() {
                   playsInline
                   className="w-full h-full object-cover"
                 >
-                  <source src="/videos/2.mp4" type="video/mp4" />
+                  <source src="../videos/2.mp4" type="video/mp4" />
                 </video>
               </div>
             </div>
@@ -555,7 +555,7 @@ export default function KryefaqjaPage() {
                 playsInline
                 className="w-full h-full object-cover"
               >
-                <source src="/videos/3.mp4" type="video/mp4" />
+                <source src="../videos/3.mp4" type="video/mp4" />
               </video>
             </div>
           </div>
