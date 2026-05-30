@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -10,109 +10,91 @@ export default function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 30);
+    handleScroll();
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   const navLinks = [
-    { href: "/kryefaqja#akomodimi", label: "AKOMODIMI DHE SHËRBIMI" },
-    { href: "/kryefaqja#momentet", label: "MOMENTET" },
-    { href: "/kryefaqja#kontakti", label: "NA KONTAKTONI" },
+    { href: "/kryefaqja", label: "Akomodimi" },
+    { href: "/momentet", label: "Momentet" },
+    { href: "/kontakti", label: "Kontakti" },
   ];
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled
-        ? "bg-cream/98 navbar-blur shadow-luxury"
-        : "bg-cream/95 navbar-blur shadow-sm"
-        }`}
+      className={`fixed left-0 right-0 top-0 z-50 border-b transition-all duration-500 ${
+        scrolled || menuOpen
+          ? "border-gold/30 bg-cream-light/94 shadow-[0_16px_50px_rgba(82,65,37,0.12)] navbar-blur"
+          : "border-gold/15 bg-cream-light/84 navbar-blur"
+      }`}
     >
-      <nav className="max-w-7xl mx-auto px-6 lg:px-12">
-        <div className="flex items-center justify-between h-28 lg:h-36">
-          {/* Logo */}
-          <Link href="/kryefaqja" className="group flex items-center">
-            {/* Mobile logo */}
+      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+        <div className="flex h-[86px] items-center justify-between lg:h-[108px]">
+          <Link
+            href="/kryefaqja"
+            className="group flex min-w-0 items-center"
+            aria-label="Lulja Luxury"
+          >
             <Image
-              src="/LuljaLuxury/images/logo.png"
+              src="/LuljaLuxury/images/logo-nav.png"
               alt="Lulja Luxury Logo"
-              width={200}
-              height={140}
-              className="block lg:hidden"
-              style={{ objectFit: "contain", height: "120px", width: "auto" }}
-              priority
-            />
-            {/* Desktop logo */}
-            <Image
-              src="/LuljaLuxury/images/logo.png"
-              alt="Lulja Luxury Logo"
-              width={260}
-              height={180}
-              className="hidden lg:block"
-              style={{ objectFit: "contain", height: "200px", width: "auto" }}
+              width={360}
+              height={204}
+              className="h-[74px] w-auto object-contain transition-transform duration-300 group-hover:scale-[1.015] lg:h-[92px]"
               priority
             />
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-10">
+          <div className="hidden items-center gap-12 lg:flex">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="elegant-link text-medium-text hover:text-gold transition-colors duration-300"
-                style={{
-                  fontFamily: "'Lato', sans-serif",
-                  fontSize: "13px",
-                  letterSpacing: "0.15em",
-                  fontWeight: 400,
-                  textDecoration: "none",
-                  textTransform: "uppercase",
-                }}
+                className="elegant-link font-luxury text-[15px] font-normal text-medium-text transition-colors duration-300 hover:text-gold-dark"
               >
                 {link.label}
               </Link>
             ))}
           </div>
 
-          {/* Mobile Hamburger */}
           <button
-            className="lg:hidden flex flex-col gap-1.5 p-2 text-dark-text"
+            className="flex h-11 w-11 items-center justify-center border border-gold/35 text-medium-text transition-colors duration-300 hover:border-gold hover:text-gold-dark lg:hidden"
             onClick={() => setMenuOpen(!menuOpen)}
+            aria-expanded={menuOpen}
             aria-label="Menu"
           >
-            <span
-              className={`block w-6 h-px bg-current transition-all duration-300 ${menuOpen ? "rotate-45 translate-y-2" : ""
+            <span className="relative block h-5 w-6">
+              <span
+                className={`absolute left-0 top-0 h-px w-6 bg-current transition-all duration-300 ${
+                  menuOpen ? "top-2 rotate-45" : ""
                 }`}
-            />
-            <span
-              className={`block w-6 h-px bg-current transition-all duration-300 ${menuOpen ? "opacity-0" : ""
+              />
+              <span
+                className={`absolute left-0 top-2 h-px w-6 bg-current transition-all duration-300 ${
+                  menuOpen ? "opacity-0" : ""
                 }`}
-            />
-            <span
-              className={`block w-6 h-px bg-current transition-all duration-300 ${menuOpen ? "-rotate-45 -translate-y-2" : ""
+              />
+              <span
+                className={`absolute left-0 top-4 h-px w-6 bg-current transition-all duration-300 ${
+                  menuOpen ? "top-2 -rotate-45" : ""
                 }`}
-            />
+              />
+            </span>
           </button>
         </div>
 
-        {/* Mobile Menu */}
         <div
-          className={`lg:hidden overflow-hidden transition-all duration-500 ${menuOpen ? "max-h-80 pb-6" : "max-h-0"
-            }`}
+          className={`overflow-hidden transition-all duration-500 lg:hidden ${
+            menuOpen ? "max-h-96 pb-6" : "max-h-0"
+          }`}
         >
-          <div className="flex flex-col gap-5 pt-4 border-t border-gold/20">
+          <div className="flex flex-col border-t border-gold/20 pt-3">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-medium-text hover:text-gold transition-colors duration-300"
-                style={{
-                  fontFamily: "'Lato', sans-serif",
-                  fontSize: "13px",
-                  letterSpacing: "0.2em",
-                  textDecoration: "none",
-                  textTransform: "uppercase",
-                }}
+                className="font-luxury border-b border-gold/10 py-4 text-[17px] text-medium-text transition-colors duration-300 hover:text-gold-dark"
                 onClick={() => setMenuOpen(false)}
               >
                 {link.label}
